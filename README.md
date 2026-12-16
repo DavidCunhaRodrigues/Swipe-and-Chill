@@ -48,7 +48,6 @@ le match se fait tout seul.
 - [ ] Comptes utilisateurs et watchlists
 - [ ] Recherche de films
 
-Actuellement en période de partiel, le projet est en pause et reprendra dès que possible.
 
 ## Lancer le projet
 
